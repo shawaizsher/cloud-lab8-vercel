@@ -3,7 +3,7 @@ export default function Home() {
   const appName = process.env.NEXT_PUBLIC_APP_NAME ?? "Lab8_App";
 
   const labs = [
-    "Lab 1 — Intro to Cloud",
+    "Lab 1 — Introduction to Cloud",
     "Lab 2 — Docker Basics",
     "Lab 3 — Docker Compose",
     "Lab 4 — LocalStack (AWS Local)",
